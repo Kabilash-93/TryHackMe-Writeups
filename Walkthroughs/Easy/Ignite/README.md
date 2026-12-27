@@ -40,7 +40,7 @@ The scan revealed that port 80 was open and running Apache HTTP Server 2.4.18 on
 
 The HTTP service also revealed that the website was running Fuel CMS.
 
-![Nmap Scan](Walkthroughs/Images/Ignite/01-nmap-scan.png.png)
+![Nmap Scan](https://raw.githubusercontent.com/Kabilash-93/TryHackMe-Writeups/refs/heads/main/Walkthroughs/Images/Ignite/01-nmap-scan.png.png)
 
 ### 2. Web Enumeration
 
