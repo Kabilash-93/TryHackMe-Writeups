@@ -208,7 +208,7 @@ The flag was accessible through the web shell, and we retrieved its contents.
 **User Flag:**
 
 ```text
-THM{fdk4ka34vk346ksxfr21tg789ktf45}
+THM{**************************}
 ```
 
 With the user flag captured, we moved on to privilege escalation.
@@ -349,7 +349,7 @@ type root.txt
 **Root Flag:**
 
 ```text
-THM{1fk5kf469devly1gl320zafgl345pv}
+THM{*************************}
 ```
 
 Successfully completed the Relevant room!
