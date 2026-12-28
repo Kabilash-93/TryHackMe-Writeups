@@ -53,7 +53,7 @@ All activities were performed in authorized lab environments.
 
 ## Connect
 
-- [TryHackMe Profile](https://tryhackme.com/)
+- [TryHackMe Profile](https://tryhackme.com/p/Kabi.Sec)
 - [GitHub Profile](https://github.com/Kabilash-93)
 
 ---
