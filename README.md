@@ -14,7 +14,7 @@ A collection of my TryHackMe room walkthroughs, documenting my hands-on cybersec
 
 | Room | Category | Writeup |
 |---|---|---|
-| Relevant | Penetration Testing | [View Writeup](Walkthroughs/Medium/Relevant.md) |
+| Relevant | Penetration Testing | [View Writeup](Walkthroughs/Medium/Relevant/) |
 
 ## Topics Covered
 
