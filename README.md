@@ -36,7 +36,7 @@ TryHackMe-Writeups/
 │   │   └── Ignite/
 │   │
 │   └── Medium/
-│       └── Relevant.md
+│       └── Relevant/
 │
 ├── Images/
 │   ├── Ignite/
